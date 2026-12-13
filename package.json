@@ -1,0 +1,14 @@
+{
+  "name": "payment-recon-claude-workflow",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js / TypeScript payment ledger & settlement reconciliation showcase with Claude Code CLAUDE.md, custom commands, hooks, and CI.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "demo": "node src/cli.ts",
+    "verify": "node --test tests/*.test.ts && node src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

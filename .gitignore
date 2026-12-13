@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules/
+secrets/
+fixtures/raw-pci/
+*.pem
+*.key
+*.log
